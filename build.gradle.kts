@@ -18,7 +18,7 @@ repositories {
 
 dependencies {
     testImplementation(kotlin("test"))
-    implementation("eu.cafestube:WetSchematics:2.0.8-SNAPSHOT")
+    implementation("eu.cafestube:WetSchematics:2.1.0-SNAPSHOT")
     implementation("commons-cli:commons-cli:1.9.0")
 
     implementation("team.unnamed:creative-api:1.15.3")
